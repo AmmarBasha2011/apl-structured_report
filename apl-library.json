@@ -1,20 +1,20 @@
 {
-  "name": "structured_report",
-  "package": "structured-report",
-  "version": "1.0.0",
-  "title": "مكتبة structured_report — مكتبة structured_report للغة APL للغة APL",
-  "description": "مكتبة structured_report للغة APL. كلمات عربية للغة APL تلف حزمة structured_report.",
-  "entry": "structured_report_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "structured-report"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "structured_report"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-structured_report"
+ "name": "structured_report",
+ "package": "structured-report",
+ "version": "1.0.0",
+ "title": "مكتبة structured_report للغة APL",
+ "description": "مكتبة structured_report للغة APL. كلمات عربية للغة APL تلف حزمة structured_report.",
+ "entry": "structured_report_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "structured-report"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "structured_report"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-structured_report"
 }
